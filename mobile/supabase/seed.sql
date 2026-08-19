@@ -1,0 +1,3 @@
+-- Intentionally empty.
+-- Production identities and institution records must never be copied into local resets.
+-- Deterministic development fixtures will be added with their tests in later phases.

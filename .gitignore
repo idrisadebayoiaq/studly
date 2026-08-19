@@ -1,0 +1,29 @@
+# Accidental root lockfile from npm install outside mobile/
+/package-lock.json
+
+# Editor / tooling
+.cursor/
+.vscode/
+.idea/
+
+# Env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+google-services.json
+*firebase-adminsdk*.json
+
+# Build artifacts
+.expo/
+dist/
+web-build/
+.DS_Store
+npm-debug.*
+yarn-debug.*
+yarn-error.*

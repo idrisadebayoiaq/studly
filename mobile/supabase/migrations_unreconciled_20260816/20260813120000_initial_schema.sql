@@ -1,0 +1,2 @@
+-- Studly Phase 1 schema (applied to Supabase project lpreoomcsvwxdiozqcjk)
+-- See mobile/README.md for setup
